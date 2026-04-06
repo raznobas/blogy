@@ -1,0 +1,10 @@
+/vendor/
+/.env
+/.env.local
+/.history/
+/.codex/
+/var/cache/*
+!/var/cache/.gitkeep
+/var/compile/*
+!/var/compile/.gitkeep
+node_modules/

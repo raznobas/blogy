@@ -1,0 +1,9 @@
+.git
+.gitignore
+.codex
+.planning
+.history
+vendor
+var/cache
+var/compile
+docker-compose.override.yml

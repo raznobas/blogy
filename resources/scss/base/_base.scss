@@ -1,0 +1,55 @@
+﻿@use '../abstracts/variables' as v;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: v.$font-family-base;
+  line-height: v.$line-height-base;
+  background: v.$surface;
+  color: v.$text-color;
+}
+
+a {
+  color: v.$link;
+  text-decoration: underline;
+
+  &:hover {
+    color: v.$link-hover;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: v.$text-strong;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

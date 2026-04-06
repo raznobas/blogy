@@ -1,0 +1,88 @@
+﻿@use '../abstracts/variables' as v;
+
+.article-page {
+  background: #fff;
+  border: 1px solid v.$card-border;
+  border-radius: v.$radius;
+  padding: 20px;
+  box-shadow: v.$shadow;
+}
+
+.article-page__head {
+  margin-bottom: 16px;
+}
+
+.article-page__title {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.article-page__meta {
+  margin-top: 10px;
+  color: v.$muted;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.article-page__categories {
+  margin-top: 10px;
+  font-size: 11px;
+}
+
+.article-page__media {
+  overflow: hidden;
+  border: 1px solid v.$card-border;
+  border-radius: v.$radius;
+  background: #dde3e7;
+  aspect-ratio: 16 / 9;
+
+  img,
+  .article-page__fallback {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.article-page__fallback {
+  display: block;
+  background: linear-gradient(140deg, #9ca8b4 0%, #e1e6ea 100%);
+}
+
+.article-page__description {
+  margin-top: 14px;
+  font-size: 13px;
+  color: v.$text-strong;
+}
+
+.article-page__content {
+  margin-top: 18px;
+
+  h2 {
+    margin-bottom: 8px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  p {
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: normal;
+  }
+}
+
+.related {
+  margin-top: 32px;
+}
+
+@media (max-width: 760px) {
+  .article-page {
+    padding: 16px;
+  }
+
+  .article-page__title {
+    font-size: 22px;
+  }
+}

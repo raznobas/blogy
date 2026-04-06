@@ -1,0 +1,51 @@
+﻿@use '../abstracts/variables' as v;
+
+.site-header,
+.site-footer {
+  background: v.$brand;
+}
+
+.site-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.site-logo {
+  display: inline-block;
+  padding: 12px 0;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.site-main {
+  padding: 34px 0 46px;
+}
+
+.site-shell {
+  width: min(100% - 48px, v.$container-max-width);
+  margin: 0 auto;
+}
+
+.site-footer {
+  padding: 28px 0;
+  text-align: center;
+
+  small {
+    color: #dbe3e8;
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-shell {
+    width: min(100% - 24px, v.$container-max-width);
+  }
+
+  .site-main {
+    padding: 24px 0 32px;
+  }
+}
